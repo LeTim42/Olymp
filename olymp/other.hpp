@@ -37,7 +37,7 @@ namespace other {
         vi prev(n);
         d[0] = -inf;
         f0r(i,n) {
-            int j = lower_bound(all(d), ids[i]) - d.be;
+            int j = lower_bound(all(d), a[i]) - d.be;
             if (d[j-1] < a[i] && a[i] < d[j]) {
                 d[j] = a[i];
                 pos[j] = i;
